@@ -1,0 +1,44 @@
+import { useFullscreen } from 'ahooks'
+import IconButton from '../ui/button/IconButton'
+import { FullscreenExitOutlined } from '@ant-design/icons'
+import { BasicTarget } from 'ahooks/lib/utils/domTarget'
+import IconFull from '@/assets/icons/jsx/IconFull'
+
+type PropsType = {
+  target: BasicTarget
+}
+
+const Fullscreen: FC<PropsType> = memo(({ target }) => {
+  const [isFullScreen, { enterFullscreen, exitFullscreen }] =
+    useFullscreen(target)
+
+  const { t } = useTranslation()
+
+  if (isFullScreen) {
+    return (
+      <IconButton
+        tippyProps={{
+          content: t('common.exit', { defaultValue: '退出' }),
+        }}
+        onClick={exitFullscreen}
+      >
+        <FullscreenExitOutlined />
+      </IconButton>
+    )
+  }
+
+  return (
+    <IconButton
+      tippyProps={{
+        content: t('common.fullScreen', { defaultValue: '全屏' }),
+      }}
+      onClick={enterFullscreen}
+    >
+      <IconFull className="scale-95" />
+    </IconButton>
+  )
+})
+
+Fullscreen.displayName = 'Fullscreen'
+
+export default Fullscreen

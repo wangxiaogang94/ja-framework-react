@@ -1,0 +1,61 @@
+app:
+  title: 模版
+login:
+  logout: 退出登录
+common:
+  clear: 清空
+  default: 默认
+  device: 设备
+  emptyContent: 暂无数据
+  exit: 退出
+  fullScreen: 全屏
+  unknown: 未知
+setting:
+  map:
+    imagery:
+      calculating: 计算中
+      size: 地图缓存
+    resolution:
+      default: 默认
+      description: 为了获得最佳的地图浏览体验，请根据您的电脑性能选择合适的清晰度
+      high: 高清
+      smooth: 流畅
+      standard: 标准
+      super: 超清
+      ultra: 超高清
+    uavDetailFrustum: 无人机视锥
+    webgl1: WebGL 1
+  system:
+    clear:
+      description: 点击“一键清理”按钮I将清除所有本地数据恢复默认配置（包括设置内容和AR配置内容），操作前请确保已备份重要信息，以免数据丢失。
+      title: 一键清理
+  video_decoder:
+    description: 默认会根据浏览器是否支持，按照WCS、MSE、Simd、Wasm的顺序自动选择解码器。
+    mse: MSE
+    simd: SIMD
+    wasm: Wasm
+    wcs: WCS
+  warnning:
+    isAddMap: 告警上图
+    isAllowAlarmNotification: 允许告警通知
+    isAllowEventNotification: 允许事件通知
+    isHaveAvdio: 声音报警
+    isHaveLight: 光信号报警
+  warning:
+    description: 根据需要选择开启或关闭以上告警设置
+  voice:
+    title: 语音播报
+flightArea:
+  type:
+    countZone:
+      info: 适用于算法需要特别处理的区域，如数据分析区域
+      title: AI计算区
+    electronicFence:
+      info: 飞行器只能在此作业的特定区域
+      title: 电子围栏
+    noCountZone:
+      info: 适用于算法忽略的区域，如非监控区域
+      title: 非计算区
+    noFly:
+      info: 限制飞行器进入的区域
+      title: 禁飞区
